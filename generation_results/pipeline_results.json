@@ -1,133 +1,128 @@
 {
-  "timestamp": "2026-01-11T07:04:24.041670",
-  "date": "2026-01-11",
+  "timestamp": "2026-01-22T03:00:11.457723",
+  "date": "2026-01-22",
   "analysis": {
     "emotional_valence": 0.1,
-    "tension_level": 0.6,
-    "hope_factor": 0.4,
+    "tension_level": 0.4,
+    "hope_factor": 0.5,
     "energy_level": "medium",
     "dominant_themes": [
+      "entertainment",
       "politics",
-      "conflict",
-      "science",
-      "economy",
       "technology"
     ],
-    "summary": "A day marked by global tensions and conflicts, but with some positive notes in science and economy."
+    "summary": "A neutral day with a mix of lighthearted news and ongoing global tensions."
   },
   "selection": {
-    "primary": "gentle_tension",
-    "primary_score": 0.934,
-    "secondary": "cautious_hope",
-    "secondary_score": 0.848,
-    "intensity_level": "high",
-    "blend_ratio": 0.52,
+    "primary": "cautious_hope",
+    "primary_score": 0.924,
+    "secondary": "serene_resilience",
+    "secondary_score": 0.826,
+    "intensity_level": "medium",
+    "blend_ratio": 0.53,
     "all_scores": [
       {
-        "archetype": "gentle_tension",
-        "score": 0.934,
-        "components": {
-          "valence": 0.779,
-          "tension": 1.0,
-          "hope": 1.0,
-          "energy": 1.0
-        }
-      },
-      {
         "archetype": "cautious_hope",
-        "score": 0.848,
+        "score": 0.924,
         "components": {
           "valence": 0.939,
           "tension": 0.895,
-          "hope": 0.641,
+          "hope": 0.895,
           "energy": 1.0
         }
       },
       {
         "archetype": "reflective_calm",
-        "score": 0.743,
+        "score": 0.892,
         "components": {
           "valence": 0.939,
-          "tension": 0.169,
+          "tension": 0.641,
+          "hope": 1.0,
+          "energy": 1.0
+        }
+      },
+      {
+        "archetype": "serene_resilience",
+        "score": 0.826,
+        "components": {
+          "valence": 0.779,
+          "tension": 1.0,
+          "hope": 0.641,
+          "energy": 1.0
+        }
+      },
+      {
+        "archetype": "gentle_tension",
+        "score": 0.812,
+        "components": {
+          "valence": 0.779,
+          "tension": 0.641,
           "hope": 0.895,
           "energy": 1.0
         }
       },
       {
         "archetype": "melancholic_beauty",
-        "score": 0.705,
+        "score": 0.629,
         "components": {
           "valence": 0.21,
           "tension": 0.895,
-          "hope": 0.895,
-          "energy": 1.0
-        }
-      },
-      {
-        "archetype": "serene_resilience",
-        "score": 0.654,
-        "components": {
-          "valence": 0.779,
-          "tension": 0.641,
-          "hope": 0.368,
+          "hope": 0.641,
           "energy": 1.0
         }
       },
       {
         "archetype": "tranquil_optimism",
-        "score": 0.306,
+        "score": 0.484,
         "components": {
           "valence": 0.21,
-          "tension": 0.169,
-          "hope": 0.169,
+          "tension": 0.641,
+          "hope": 0.368,
           "energy": 1.0
         }
       }
     ]
   },
   "prompt": {
-    "prompt": "Cinematic ambient, with soft synths, vast atmospheric pads and subtle strings, atmospheric and thoughtful, hopeful, moderate 71 BPM, stereo, spacious",
-    "prompt_minimal": "cinematic ambient, soft synths, atmospheric, vast, 71 BPM, stereo",
-    "prompt_natural": "A atmospheric and thoughtful piece of cinematic ambient music with vast textures featuring soft synths and vast atmospheric pads, at a moderate 71 BPM tempo",
+    "prompt": "Ambient electronic, with smooth swelling strings, soft synths and gentle bells, hopeful and building, calm, moderate 72 BPM, stereo, spacious",
+    "prompt_minimal": "ambient electronic, smooth swelling strings, hopeful, textured, 72 BPM, stereo",
+    "prompt_natural": "A hopeful and building piece of ambient electronic music with textured textures featuring smooth swelling strings and soft synths, at a moderate 72 BPM tempo",
     "components": {
-      "genre": "cinematic ambient",
+      "genre": "ambient electronic",
       "base_instruments": [
+        "smooth swelling strings",
         "soft synths",
-        "vast atmospheric pads",
-        "subtle strings"
+        "gentle bells"
       ],
       "base_moods": [
-        "atmospheric",
-        "thoughtful",
         "hopeful",
-        "careful"
+        "building",
+        "calm"
       ],
-      "base_tempo": 68,
+      "base_tempo": 72,
       "texture_timbre": [
-        "vast",
-        "balanced"
+        "textured",
+        "dense"
       ],
       "texture_movement": [
-        "careful",
-        "expanding"
+        "gridded",
+        "bouncing"
       ],
       "texture_harmonic": [
-        "dissonant hints"
+        "catchy"
       ],
-      "tempo_final": 71,
+      "tempo_final": 72,
       "instrument_variant": 2,
-      "primary_archetype": "gentle_tension",
-      "secondary_archetype": "cautious_hope",
-      "blend_ratio": 0.52,
-      "intensity_level": "high",
+      "primary_archetype": "cautious_hope",
+      "secondary_archetype": "serene_resilience",
+      "blend_ratio": 0.53,
+      "intensity_level": "medium",
       "source_themes": [
+        "entertainment",
         "politics",
-        "conflict",
-        "science",
-        "economy",
         "technology"
       ],
-      "date_seed": "2026-01-11"
+      "date_seed": "2026-01-22"
     }
   }
 }
