@@ -5,6 +5,7 @@ description = "An AI based NEWS → SENTIMENT → AI GENERATED MUSIC running on 
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "certifi>=2026.10.19",
     "colorama>=0.4.6",
     "dotenv>=0.9.9",
     "fastapi>=0.128.0",
