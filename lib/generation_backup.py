@@ -88,14 +88,19 @@ def _get_access_token(credentials: dict) -> Optional[str]:
         return None
 
 
-def _create_zip(source_dir: Path, zip_path: Path) -> bool:
-    """Create a zip file from source directory."""
+def _create_zip(source_dir: Path, zip_path: Path, news_file: Optional[Path] = None) -> bool:
+    """Create a zip file from source directory, optionally adding the day's news file as news_data.json."""
     try:
         with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as zipf:
             for file_path in source_dir.rglob('*'):
                 if file_path.is_file():
                     arcname = file_path.relative_to(source_dir)
                     zipf.write(file_path, arcname)
+            if news_file is not None:
+                try:
+                    zipf.write(news_file, "news_data.json")
+                except Exception as e:
+                    logger.warning(f"[Backup] Could not add news file to zip: {e}")
         return True
     except Exception as e:
         logger.error(f"[Backup] Failed to create zip: {e}")
@@ -178,8 +183,14 @@ def backup_generation_results() -> bool:
     zip_filename = f"generation_results_{today_str}.zip"
     zip_path = PROJECT_ROOT / zip_filename
     
+    # Include the same day's news file if present
+    news_path = PROJECT_ROOT / f"news_data_{today_str}.json"
+    if not news_path.is_file():
+        logger.info(f"[Backup] {news_path.name} not found, zip will not include news data")
+        news_path = None
+    
     logger.info(f"[Backup] Creating {zip_filename}...")
-    if not _create_zip(GENERATION_RESULTS_DIR, zip_path):
+    if not _create_zip(GENERATION_RESULTS_DIR, zip_path, news_path):
         return False
     
     # Upload to Dropbox
